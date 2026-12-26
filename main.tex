@@ -1,0 +1,340 @@
+%%%%%%%%%%% 福建理工大学 毕业设计模板  %%%%%%%%%%%
+%      author: 福建理工大学计数学院-计算机教研室 林巍        %
+%      模板基于 overleaf 南京师范大学模板        %
+%      让我们从繁琐的格式中解放出来！             %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass{fjuthesis}
+
+% 加载 MATLAB 代码高亮宏包（按需保留）
+\usepackage[framed,numbered,autolinebreaks,useliterate]{mcode}
+
+
+
+% 如有其他个人宏包需求，可在此添加
+% \usepackage{...}
+
+\begin{document}
+
+% ============================================================
+% 封面（请将 cover.pdf 与本文档放在同一目录）
+% ============================================================
+\bibliographystyle{plainnat}
+\includepdf[pages=-]{cover.pdf}
+
+% 设置图表编号按章节
+\setfigtabnumbering
+
+% ============================================================
+% 中文摘要
+% ============================================================
+\cnkeywords{关键词1; 关键词2; 关键词3; 关键词4; 关键词5}
+\pagenumbering{Roman}
+
+\begin{cnabstract}
+论文摘要是全文独立完整的微型缩影，无需引用图表、参考文献，语言精炼客观、逻辑连贯，篇幅通常控制在 200–300 字。写作需按固定逻辑逐层铺展：首先简明点明研究背景与现存痛点，说明本研究开展的必要性；其次清晰阐述研究目标、核心研究思路与采用的实验、理论或调研方法；接着客观呈现通过研究得到的关键数据、现象、结论等核心结果；最后提炼成果创新点、理论价值或工程应用意义，点明研究的局限与后续拓展方向。全程避免主观评价、冗余铺垫与口语化表述，用词专业凝练，让读者仅通过摘要就能快速把握整篇论文的研究脉络、核心贡献与价值。
+\end{cnabstract}
+
+% ============================================================
+% 英文摘要
+% ============================================================
+\enkeywords{keyword1, keyword2, keyword3, keyword4, keyword5}
+
+\begin{enabstract}
+An abstract serves as a self-contained, concise miniature of an entire research paper, without figures, tables or citations. It should be written in objective, compact and coherent language, generally ranging from 200 to 300 words. Its writing follows a standard logical flow: first, briefly introduce the research background and existing research gaps to illustrate the necessity of this study; second, clearly state the research objectives, core research framework and adopted theoretical, experimental or investigative methodologies; third, objectively present pivotal data, observed phenomena and core conclusions obtained from the research; finally, summarize the innovations, theoretical values or practical engineering implications of the findings, as well as limitations of the current work and directions for further research. Subjective judgments, redundant introductions and colloquial expressions must be avoided throughout the writing process. Professional and succinct wording is required, enabling readers to fully grasp the research context, core contributions and significance of the whole paper merely by reading the abstract.
+\end{enabstract}
+
+% ============================================================
+% 目录
+% ============================================================
+\makefjutoc
+
+% ============================================================
+% 第1章 绪论
+% ============================================================
+\fjusection{绪论}
+
+\subsection{研究背景与研究目的}
+
+北国风光，千里冰封，万里雪飘。
+望长城内外，惟余莽莽；大河上下，顿失滔滔。
+山舞银蛇，原驰蜡象，欲与天公试比高。
+须晴日，看红装素裹，分外妖娆。
+江山如此多娇，引无数英雄竞折腰。
+惜秦皇汉武，略输文采；唐宗宋祖，稍逊风骚。
+一代天骄，成吉思汗，只识弯弓射大雕。
+俱往矣，数风流人物，还看今朝。
+
+\subsubsection{放自己的标题}
+$\times \times \times\times \times \times\times \times \times\times \times \times\times \times \times\times \times \times\times \times \times$
+
+\subsubsection{$\times \times \times\times \times \times$}
+$\times \times \times\times \times \times\times \times \times\times \times \times\times \times \times\times \times \times\times \times \times$
+
+\subsection{大括号里面放标题}
+
+\newpage
+
+% ============================================================
+% 第2章 公式的编辑方法
+% ============================================================
+\fjusection{公式的编辑方法}
+
+\subsection{公式的输入方法}
+
+% 行内公式
+使用美元符号进行行内公式输入：$a^2+b^2=c^2$。
+
+% 行间公式（双美元符号）
+使用双美元符号进行行间公式输入：$$a^2+b^2=c^2.$$
+
+% math 环境（行内）
+使用 math 环境进行行内公式输入：
+\begin{math}
+    a^2+b^2=c^2.
+\end{math}
+
+\subsection{复杂公式的输入方法}
+
+equation 环境下启用自动编号：
+\begin{equation}
+    x^3+x^2+x+1=0
+\end{equation}
+
+equation* 环境下不启用自动编号，可手动编号：
+\begin{equation*}
+    x^3+x^2+x+1=0
+    \tag{2.1}
+\end{equation*}
+
+本文介绍使用 equation 环境输入复杂公式，例：
+\begin{equation}
+\label{f1}
+    \left\{
+    \begin{aligned}
+        &\phi _t =-(\phi^3 -g\phi ^2-\epsilon \phi +(1+\Delta  )^2 \phi),\\
+        &\phi(x,y,0)=\phi_0(x,y),\\
+        &\phi (x+L,y,t)=\phi(x,y,t),\\
+        &\phi (x,y+L,t)=\phi (x,y,t),
+    \end{aligned}
+    \right.\tag{2.2}
+\end{equation}
+
+引用公式可使用 ref 命令。例如：公式$(\ref{f1})$是一个复杂的数学公式。
+
+\subsection{参考文献的引用}
+
+在正文中引用参考文献可使用 cite 命令。例如：参考文献~\cite{ref1}~是一篇重要文献，在 PDF 中点击可跳转到对应参考文献。
+
+\newpage
+
+% ============================================================
+% 第3章 图表的使用
+% ============================================================
+\fjusection{图表的使用}
+
+\subsection{图的引用}
+
+LaTeX 提供 TikZ 矢量图绘制工具，但学习曲线较陡，本节仅介绍如何插入外部图片。
+
+\textbf{第一步：}将所需图片放在与 main.tex 同一目录。
+
+\textbf{第二步：}调用图片。单图调用如下：
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[height=6cm,width=7.5cm]{0.jpg} 
+    \caption{\songti{这是一张图的调用.}}
+    \captionsetup{font={small,bf,stretch=1}}
+    \label{figure1}
+\end{figure}
+
+多图并排调用如下：
+\begin{figure}[htbp]
+    \centering
+    \subfigure[$T=0$]{
+    \includegraphics[height=4cm,width=4.5cm]{0.jpg} 
+    }
+    \quad
+    \subfigure[$T=10$]{
+    \includegraphics[height=4cm,width=4.5cm]{10.jpg} 
+    }
+    \quad
+    \subfigure[$T=20$]{
+    \includegraphics[height=4cm,width=4.5cm]{20.jpg} 
+    }
+    \caption{\songti{这是多张图的调用}}
+    \captionsetup{font={small,bf,stretch=1}}
+    \label{figure2}
+\end{figure}
+
+使用 ref 命令引用图片。例如：图$\ref{figure1}$为单图，图$\ref{figure2}$为多图并排。
+
+\subsection{表的生成}
+
+\textbf{例1：}简单三线表
+\begin{table}[htbp]
+    \centering
+    \setlength{\tabcolsep}{10mm}
+    \begin{tabular}{ccc}
+        \hline
+        年份 & 工资(元) & 涨幅 \\
+        \hline
+        $1900$ & $10$ & -- \\
+        $2000$ & $100$ & $1000\%$ \\
+        $2100$ & $1000$ & $1000\%$ \\
+        \hline
+    \end{tabular}
+    \caption{\centering{简单的表格}}
+    \captionsetup{font={small,bf,stretch=1}}
+    \label{table1}
+\end{table}
+
+\textbf{例2：}带斜线的表头
+\begin{table}[H]
+    \centering
+    \setlength{\tabcolsep}{4mm}
+    \begin{threeparttable}
+        \begin{tabular}{c|ccccc}
+            \hline
+            \diagbox{数值格式}{所需时间(s)}{时刻} & $t=20$ & $t=40$ & $t=60$ & $t=70$ & $t=80$ \\
+            \hline
+            PAVF格式 & $6.4571$ & $17.8073$ & $31.6309$ & $38.1617$ & $43.9885$ \\
+            \hline
+            AVF格式 & $19.0332$ & $48.5705$ & $78.6096$ & $91.5572$ & $122.6046$ \\
+            \hline
+        \end{tabular}
+    \end{threeparttable}
+    \caption{\centering{带斜线的表}}
+    \captionsetup{font={small,bf,stretch=1}}
+    \label{table2}
+\end{table}
+
+\textbf{例3：}带注释的表
+\begin{table}[H]
+    \centering
+    \setlength{\tabcolsep}{4mm}
+    \begin{threeparttable}
+        \begin{tabular}{c|ccccc}
+            \hline
+            \diagbox{数值格式\tnote{*}}{所需时间(s)}{时刻} & $t=20$ & $t=40$ & $t=60$ & $t=70$ & $t=80$ \\
+            \hline
+            PAVF格式 & $6.4571$ & $17.8073$ & $31.6309$ & $38.1617$ & $43.9885$ \\
+            \hline
+            AVF格式 & $19.0332$ & $48.5705$ & $78.6096$ & $91.5572$ & $122.6046$ \\
+            \hline
+        \end{tabular}
+        \captionsetup{font={small,bf,stretch=1}}
+        \begin{tablenotes}
+            \footnotesize
+            \item[*] 统一起见，两种格式均采用迭代算法。
+        \end{tablenotes}
+    \end{threeparttable}
+    \caption{\centering{带注释的表}}
+    \label{table3}
+\end{table}
+
+引用表格同样使用 ref 命令。例如：表$\ref{table1}$简单，表$\ref{table2}$较复杂，表$\ref{table3}$更复杂。
+
+\newpage
+
+% ============================================================
+% 第4章 算法实现
+% ============================================================
+\fjusection{算法实现}
+
+\begin{algorithm}[!ht]
+    \renewcommand{\algorithmicrequire}{\textbf{输入：}}
+    \renewcommand{\algorithmicensure}{\textbf{输出：}}
+    \caption{算法的名称}
+    \label{power0}
+    \begin{algorithmic}[1]
+        \REQUIRE 给定初值
+        \ENSURE 结果
+
+        \STATE 系数矩阵；
+        \STATE 右端项；
+
+        \FORALL {$k=1,2,\cdots,Iter$}
+            \STATE $N=N(\widehat{\varPhi}^0,\widehat{\varPhi}^1)$；
+            \STATE $A=A(\widehat{\varPhi}^1)$；
+            \STATE $\widehat{\varPhi}^2=A\backslash N$；
+            \STATE $\widehat{\varPhi}^0=\widehat{\varPhi}^1$；
+            \STATE $\widehat{\varPhi}^1=\widehat{\varPhi}^2$；
+        \ENDFOR
+
+        \IF {$a < 0$}
+            \STATE $y = 2$；
+        \ELSE
+            \STATE $y = 4$；
+        \ENDIF
+
+        \WHILE {a < 0}
+            \STATE a--；
+        \ENDWHILE
+
+        \REPEAT
+            \STATE a--
+        \UNTIL {$a < 0$}
+
+        \STATE \textbf{return} $\widehat{\varPhi}^1$.
+    \end{algorithmic}
+\end{algorithm}
+
+算法环境中已包含 for、while、if、do...while 等常用结构，更多需求可查阅相关文档。
+
+\newpage
+
+% ============================================================
+% 第5章 补充说明
+% ============================================================
+\fjusection{补充说明}
+
+下面说明使用本模板的注意事项：
+
+\begin{enumerate}[1)]
+\item \textbf{封面处理：}在文章开篇，需用 Word 填写题目、姓名等信息后转成 PDF，\textcolor{red}{将其重命名为 cover.pdf 后上传到与 main.tex 同一目录}。封面也可直接用 LaTeX 排版，但使用 PDF 导入更为方便。
+
+\item \textbf{代码附录：}附录中若需插入代码，请将代码文件（如 \texttt{Untitled\_dedai.m}）放在与 main.tex 同一目录。\texttt{mcode} 宏包专门处理 MATLAB 代码高亮；Python、C、Java 等语言需另行配置 \texttt{listings} 环境，可参考网络资料。
+
+\item \textbf{参考文献：}参考文献中的 \texttt{\textbackslash href} 命令可为文献添加超链接，在 PDF 中点击即可直达文献页面。若不需要此功能可删除。另外，也可使用 \texttt{.bib} 文件配合 BibTeX/BibLaTeX 进行更规范的文献管理，但配置稍复杂。
+
+\item \textbf{页眉同步：}使用 \texttt{\textbackslash fjusection\{标题\}} 命令代替 \texttt{\textbackslash section\{标题\}}，可自动同步页眉显示，无需手动设置 \texttt{\textbackslash markboth}。
+
+\item \textbf{新增章节：}如需新增章节，直接使用 \texttt{\textbackslash fjusection\{新章标题\}} 即可，格式会自动处理。
+\end{enumerate}
+
+\newpage
+
+% ============================================================
+% 附录
+% ============================================================
+\begin{fjuappendix}
+所推导出的迭代算法代码如下：
+\lstset{
+    caption={迭代算法},
+    aboveskip=0pt,
+}
+% 请将 Untitled_dedai.m 放在与本文件同一目录
+% \lstinputlisting[language=Matlab]{Untitled_dedai.m}
+
+\textcolor{red}{「如无代码可放其他内容，不需要附录可删除此章节。」}
+\end{fjuappendix}
+
+% ============================================================
+% 参考文献
+% ============================================================
+\begin{fjubibliography}
+    \bibitem{ref1}\href{https://www.sciencedirect.com/science/article/pii/S0893965921003098}{H.G. Lee, A non-iterative and unconditionally energy stable method the Swift--Hohenberg equation with quadratic--cubic nonlinearity[J]. Applied Mathematics Letters, 2021, 123: 107579.}
+    \bibitem{ref2}\href{https://www.sciencedirect.com/science/article/pii/S0893965921000847}{Z.F. Weng, Y.F. Deng, Q.Q. Zhuang, S.Y. Zhai, A fast and efficient numerical algorithm for Swift--Hohenberg equation with a nonlocal nonlinearity[J]. Applied Mathematics Letters, 2021, 118: 107170.}
+\end{fjubibliography}
+
+% ============================================================
+% 致谢
+% ============================================================
+\begin{fjuthanks}
+时光飞逝，但韶华犹在。在这最该努力奋斗的时光，感恩所有给予帮助与支持的人。
+
+谨以此文献给所有在学术道路上默默耕耘的师长与同仁。
+\end{fjuthanks}
+
+\end{document}
